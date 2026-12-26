@@ -1,0 +1,8 @@
+{
+  "name": "lura",
+  "version": "0.4.0",
+  "description": "Lura 端到端交付运行时的 agent 操作面：手动委托触发、发车单确认、通知驱动监控、门禁与集成授权。需要 Lura CLI ≥ 0.8.1（projects / graphs list / models / --version 读口）",
+  "author": { "name": "lura" },
+  "skills": "./skills",
+  "commands": "./commands"
+}
